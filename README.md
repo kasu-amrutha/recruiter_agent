@@ -6,7 +6,7 @@ Built on **Azure OpenAI** + **Azure Container Apps** + **Postgres Flexible (pgve
 
 - **🚀 Live demo:** https://mango-flower-0619c860f.7.azurestaticapps.net/
 - **🛠 API:** https://recruit-recruiter-demo-api.yellowpond-0170cfea.japaneast.azurecontainerapps.io/
-- **Repo:** https://github.com/DandaAkhilReddy/recruiter_agent
+- **Repo:** https://github.com/kasu-amrutha/recruiter_agent
 - **Architecture:** [docs/architecture.md](docs/architecture.md)
 - **Sample JD + sample shortlist:** [samples/](samples/)
 
